@@ -1,0 +1,5 @@
+En la Ciudad de México los 5.4 millones de personas que usan el STCM desconocen el tiempo promedio de espera en la estación, el tiempo promedio de recorrido de la línea y anomalías o percances en el instante que suceden.  ATM es una aplicación web y móvil que mediante un mapa interactivo de la red, permite al usuario conocer con detalle los tiempos generales de servicio, así como el estado en las líneas y estaciones. 
+
+Para su funcionamiento proponemos el uso de la tecnología RFID en cada uno de los trenes para poder conocer factores clave para el mantenimiento como el kilometraje y último mantenimiento, así como los tiempos promedio de recorrido y arribo de los próximos trenes en las líneas y estaciones. La app también puede funcionar en su modalidad básica, con la información obtenida por la “PGT” actualmente en funcionamiento.
+
+La plataforma se desarrolló con tecnologías libres y cuenta con una Licencia Creative Commons - Atribución - No comercial - Licenciamiento recíproco, para facilitar su escalabilidad y adaptación en cualquier contexto.
